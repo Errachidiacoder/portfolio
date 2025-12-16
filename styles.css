@@ -1,4 +1,4 @@
-/* ====== CSS Variables ====== */
+
 :root {
     --primary-color: #744B93;
     --primary-dark: #a998ee;
@@ -21,7 +21,7 @@
     --gradient-accent: linear-gradient(135deg, var(--accent-color), #ff9a9e);
 }
 
-/* ====== Base Styles ====== */
+
 * {
     margin: 0;
     padding: 0;

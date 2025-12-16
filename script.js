@@ -102,8 +102,7 @@ contactForm.addEventListener('submit', (e) => {
     const name = document.getElementById('name').value;
     const email = document.getElementById('email').value;
 
-    // In a real application, you would send this data to a server
-    // For this example, we'll just show an alert
+
     alert(`Thank you for your message, ${name}! I will contact you at ${email} soon.`);
 
     // Reset form
